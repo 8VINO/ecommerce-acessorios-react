@@ -1,0 +1,35 @@
+
+.cabecalho {
+    background-color: #333;  
+    padding: 20px 0;         
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);  
+    text-align: center;
+  }
+  
+ 
+  .jshop-logo {
+    font-size: 50px;  
+    color: #ffffff;  
+    font-family: 'Arial', sans-serif;
+    font-weight: bold;
+    letter-spacing: 3px;  
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3);  
+    transition: transform 0.3s ease, text-shadow 0.3s ease;
+    text-decoration: none;  
+  }
+  
+  .jshop-logo:hover {
+    transform: scale(1.1);  
+    text-shadow: 4px 4px 10px rgba(0, 0, 0, 0.5); 
+  }
+  
+ 
+  .titulo {
+    text-align: center;
+    font-size: 32px;
+    color: #333;
+    font-family: 'Arial', sans-serif;
+    margin-top: 20px;
+    font-weight: bold;
+  }
+  
